@@ -1,0 +1,289 @@
+{
+    "leaderboard": [
+        {
+            "gems": 14,
+            "name": "Evan",
+            "boards": [],
+            "inGame": false,
+            "inMineMenu": true,
+            "currentBoard": {
+                "visible": [
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        3,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        9,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "bestPercentage": 15,
+                "bombPercentage": 10,
+                "rows": 5,
+                "cols": 5,
+                "midPercentage": 16,
+                "quality": "basic"
+            }
+        },
+        {
+            "gems": 5,
+            "name": "Jordy",
+            "boards": [],
+            "inGame": false,
+            "inMineMenu": true,
+            "currentBoard": {
+                "visible": [
+                    [
+                        3,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                ],
+                "bestPercentage": 15,
+                "bombPercentage": 10,
+                "rows": 5,
+                "cols": 5,
+                "midPercentage": 16,
+                "quality": "basic"
+            }
+        }
+    ],
+    "user": {
+        "gems": 8,
+        "name": "Bill",
+        "boards": [{
+            "visible": [
+                [
+                    0,
+                    9,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    9,
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                ]
+            ],
+            "bestPercentage": 15,
+            "bombPercentage": 10,
+            "rows": 5,
+            "cols": 5,
+            "midPercentage": 16,
+            "quality": "basic"
+        }],
+        "inGame": true,
+        "inMineMenu": true,
+        "currentBoard": {
+            "visible": [
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "bestPercentage": 32,
+            "bombPercentage": 19,
+            "rows": 10,
+            "cols": 10,
+            "midPercentage": 23,
+            "quality": "advanced"
+        }
+    }
+}

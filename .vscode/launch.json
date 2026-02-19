@@ -1,0 +1,91 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v-2_97cf5d4f"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v-2_2cb2f229"
+    },
+    {
+      "type": "java",
+      "name": "BoardGUI",
+      "request": "launch",
+      "mainClass": "ui.gui.BoardGUI",
+      "projectName": "project-k5f2v_38d3787d"
+    },
+    {
+      "type": "java",
+      "name": "Central",
+      "request": "launch",
+      "mainClass": "ui.gui.Central",
+      "projectName": "project-k5f2v_38d3787d"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v_38d3787d"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v_7d1ba26"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v_eb474d32"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v_198bcf02"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v_e8455baa"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "project-k5f2v_e933b675"
+    },
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "ui.Main",
+      "projectName": "ProjectStarter_8aa33f59"
+    }
+  ]
+}

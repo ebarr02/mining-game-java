@@ -1,0 +1,106 @@
+{
+    "leaderboard": [{
+        "gems": 31,
+        "name": "Joe",
+        "boards": [],
+        "inGame": false,
+        "inMineMenu": false,
+        "currentBoard": {
+            "visible": [
+                [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "bestPercentage": 15,
+            "bombPercentage": 10,
+            "rows": 5,
+            "cols": 5,
+            "midPercentage": 16,
+            "quality": "basic"
+        }
+    }],
+    "user": {
+        "gems": 30,
+        "name": "Jorry",
+        "boards": [],
+        "inGame": false,
+        "inMineMenu": false,
+        "currentBoard": {
+            "visible": [
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            ],
+            "bestPercentage": 15,
+            "bombPercentage": 10,
+            "rows": 5,
+            "cols": 5,
+            "midPercentage": 16,
+            "quality": "basic"
+        }
+    }
+}
